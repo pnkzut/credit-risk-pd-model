@@ -23,3 +23,6 @@ Construire un modèle robuste, interprétable et conforme à la réglementation 
 ## Technologies utilisées
 - **Python** (Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn)
 - **Jupyter Notebook** (VS Code)
+
+## Tester l'application en direct
+**[Ouvrir le Simulateur d'Octroi de Crédit & Risque](https://simulateur-credit-pd.streamlit.app)**
